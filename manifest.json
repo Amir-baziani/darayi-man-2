@@ -2,7 +2,7 @@
   "id": "./",
   "name": "دارایی من — مدیریت مالی شخصی",
   "short_name": "دارایی من",
-  "description": "مدیریت آفلاین حساب‌ها، تراکنش‌ها، بودجه‌ها، هدف‌ها، اقساط و سفرهای چندپرداختی با تسویهٔ بهینه و تقویم فارسی",
+  "description": "مدیریت آفلاین حساب‌ها، تراکنش‌ها، بودجه‌ها، هدف‌ها، اقساط و دنگ با تقویم فارسی",
   "lang": "fa",
   "dir": "rtl",
   "start_url": "./?source=pwa",
@@ -14,8 +14,8 @@
     "minimal-ui"
   ],
   "orientation": "any",
-  "background_color": "#f4f5f8",
-  "theme_color": "#5b5cf0",
+  "background_color": "#f5f4f0",
+  "theme_color": "#426d63",
   "categories": [
     "finance",
     "productivity",

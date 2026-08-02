@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_VERSION = 'darayi-man-v8.0.0';
+const CACHE_VERSION = 'darayi-man-v9.0.0';
 const APP_SHELL = [
   './',
   './index.html',
